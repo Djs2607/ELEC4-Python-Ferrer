@@ -1,7 +1,9 @@
 # ELEC 4 – Python Programming
 
 **Name:** Dan Justin C. Ferrer
+
 **Section:** IV-BSIT-B
+
 **Course:** ELEC 4 – Python Programming
 
 ## Set 1 Activities
