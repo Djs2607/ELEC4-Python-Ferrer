@@ -1,0 +1,5 @@
+23-LN-1265|Dan Justin Castro|IV-BSIT-A|95.6
+24-LN-2607|Lee Harvey Munar|IV-BSIT-C|90.5
+23-LN-5890|Mark Allen Medrano|IV-BSIT-B|90.5
+24-LN-7909|Martin Angel Padon|IV-BSIT-B|90.5
+25-LN-5678|Kimber Yanquiling|IV-BSIT-C|97.4
